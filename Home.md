@@ -24,30 +24,36 @@ Week 1-2
 - Define project scope and objectives.
 - Identify and mitigate potential risks.
 - Establish communication channels and tools.
+
 Week 3-4
 - Conduct research on external APIs for weather, attractions, etc.
 - Evaluate technical feasibility and challenges.
 - Finalize the list of features based on user requirements and project scope.
+
 Week 5-6
 - Start developing the core functionality (user authentication, basic interface).
 - Integrate with essential external services (weather forecasts, basic attraction data).
 - Implement the foundational database structure.
 - Conduct initial user testing on basic features.
+
 Week 7-8
 - Develop and integrate climatic conditions feature.
 - Implement attraction recommendations and integration with local events.
 - Begin work on accommodation finder.
 - Continue user testing to gather feedback on implemented features.
+
 Week 9-10
 - Complete accommodation finder feature.
 - Implement travel reminders and alerts.
 - Integrate collaborative planning functionalities.
 - Conduct thorough testing of all implemented features.
+
 Week 11-12
 - Address user feedback and make necessary adjustments.
 - Optimize performance and conduct stress testing.
 - Finalize user interface and user experience enhancements.
 - Prepare for the final presentation by creating the presentation document.
+
 Week 13
 - Polish and rehearse the final presentation.
 - Present TravelPlanner, showcasing key features and project achievements.
