@@ -1,3 +1,4 @@
+# Features
 1. Flight Search:
 - Real-time search flight search based on user’s budget and preferred dates.
 - Flexible filtering that enables users to easily filter and sort flights by price and airlines.
