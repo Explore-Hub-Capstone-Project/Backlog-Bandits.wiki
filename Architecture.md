@@ -1,4 +1,4 @@
-#  Project Architecture
+
 ## Solution Overview
 
 Flight Search and Booking:
