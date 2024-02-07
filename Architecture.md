@@ -10,9 +10,15 @@ Databases: mysql
 Testing: Jest  
 Package Management and Dependency Management: npm
 
-**Frontend:**    HTML, Javascript/Typescript, React/Vue, SCSS, CSS framework like Bootstrap/Material UI &/or component framework
-
-**Infrastructure:**    AWS free-tier (ec2, RDS, S3) or PASS with free-tier (e.g. Render.com, github action(CI/CD), Vercel
+**Frontend:**  
+language: Javascript  
+Core Technologies: HTML, CSS (with SCSS as a preprocessor for advanced styling capabilities) React/Vue, SCSS, CSS framework like Bootstrap/Material UI &/or component framework  
+Frameworks/Libraries: React  
+CSS Frameworks: Bootstrap 
+**Infrastructure:** 
+Cloud Services: AWS Free Tier
+**CI/CD:** 
+GitHub Actions
 
 **Project Management:**    JIRA , Github wiki 
 
