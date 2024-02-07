@@ -31,4 +31,7 @@ Personalized Travel Reminders:
 
 ## High-level Context View:
 ![Context Diagram](https://github.com/khusboo30/Backlog-Bandits/blob/main/context.png?raw=true)
+## Container view:
+![Container Diagram](https://github.com/khusboo30/Backlog-Bandits/blob/main/Container1.png?raw=true)
+
 
