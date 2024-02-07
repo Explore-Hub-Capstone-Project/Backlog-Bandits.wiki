@@ -12,7 +12,7 @@ Package Management and Dependency Management: npm
 
 **Frontend:**  
 language: Javascript  
-Core Technologies: HTML, CSS (with SCSS as a preprocessor for advanced styling capabilities) React/Vue, SCSS, CSS framework like Bootstrap/Material UI &/or component framework  
+Core Technologies: HTML, CSS (with SCSS as a preprocessor for advanced styling capabilities) 
 Frameworks/Libraries: React  
 CSS Frameworks: Bootstrap  
 
