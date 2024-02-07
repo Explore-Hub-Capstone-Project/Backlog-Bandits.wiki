@@ -15,10 +15,10 @@ language: Javascript
 Core Technologies: HTML, CSS (with SCSS as a preprocessor for advanced styling capabilities) React/Vue, SCSS, CSS framework like Bootstrap/Material UI &/or component framework  
 Frameworks/Libraries: React  
 CSS Frameworks: Bootstrap 
-**Infrastructure:** 
-Cloud Services: AWS Free Tier
-**CI/CD:** 
-GitHub Actions
+**Infrastructure:**  
+Cloud Services: AWS Free Tier 
+**CI/CD:**  
+GitHub Actions 
 
 **Project Management:**    JIRA , Github wiki 
 
