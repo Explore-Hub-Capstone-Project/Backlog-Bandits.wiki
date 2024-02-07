@@ -17,5 +17,6 @@ Our travel planner web application offers a seamless and comprehensive solution 
 ![Context Diagram](https://github.com/khusboo30/Backlog-Bandits/blob/main/context.png?raw=true)
 ## Container view:
 ![Container Diagram](https://github.com/khusboo30/Backlog-Bandits/blob/main/Container1.png?raw=true)
+## Non-functional requirements:
 
 
