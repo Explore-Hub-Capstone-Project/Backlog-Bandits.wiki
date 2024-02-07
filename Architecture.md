@@ -4,8 +4,8 @@ Our travel planner web application offers a seamless and comprehensive solution 
 ## Technology Stack:
 
 **Backend:**    
-Languages:Javascript. 
-Frameworks: NestJS. 
+Languages:Javascript  
+Frameworks: NestJS
 Databases: mysql. 
 Testing: Jest. 
 Package Management and Dependency Management: npm
