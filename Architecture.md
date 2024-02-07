@@ -1,33 +1,17 @@
 
-## Solution Overview
+## Solution Overview:
+Our travel planner web application offers a seamless and comprehensive solution for organizing travel plans efficiently. With integrated third-party flight and accommodation booking APIs, attraction discovery APIs, weather forecasting APIs, and personalized reminders. Users can easily search and book flights and accommodations, discover attractions based on preferences, stay informed about weather conditions, and set personalized reminders for upcoming plans. With our intuitive platform, traveling becomes a breeze, ensuring a hassle-free and enjoyable experience from start to finish.
+## Technology Stack:
 
-Flight Search and Booking:
+**Backend:**    Javascript, postgres/mysql, fast-api/python, pytest, poetry, MongoDB
 
-* Integrate with third-party flight booking APIs to retrieve flight information.
-* Implement a search functionality to allow users to search for flights based on their preferences (e.g., date, destination, budget).
-* Develop booking functionality to facilitate flight reservations securely.
+**Frontend:**    HTML, Javascript/Typescript, React/Vue, SCSS, CSS framework like Bootstrap/Material UI &/or component framework
 
-Accommodation Search and Booking:
+**Infrastructure:**    AWS free-tier (ec2, RDS, S3) or PASS with free-tier (e.g. Render.com, github action(CI/CD), Vercel
 
-* Integrate with APIs to fetch accommodation listings.
-* Implement search filters to allow users to refine their accommodation preferences (e.g., location, price range, amenities).
-* Develop booking features to enable users to make reservations for accommodations.
+**Project Management:**    JIRA , Github wiki 
 
-Attraction Discovery Feature:
-
-* Integrate with APIs to fetch information about attractions, landmarks, and points of interest.
-* Implement features for users to discover attractions based on their location, interests, and reviews.
-
-Weather Forecast Integration:
-
-* Integrate with weather forecast APIs to fetch current and forecasted weather data.
-* Display weather information for the user's chosen destination(s) to help them plan their activities accordingly.
-
-Personalized Travel Reminders:
-
-* Implement user authentication and authorization to manage user accounts securely.
-* Develop features for users to set personalized reminders for their upcoming trips, flight bookings, or attractions they plan to visit.
-* Utilize notifications (e.g., email, push notifications) to remind users about their upcoming travel plans.
+**Version Control:**    Github
 
 ## High-level Context View:
 ![Context Diagram](https://github.com/khusboo30/Backlog-Bandits/blob/main/context.png?raw=true)
