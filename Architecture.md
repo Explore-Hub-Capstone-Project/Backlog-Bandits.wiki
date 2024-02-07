@@ -16,7 +16,7 @@ Core Technologies: HTML, CSS (with SCSS as a preprocessor for advanced styling c
 Frameworks/Libraries: React  
 CSS Frameworks: Bootstrap  
 
-**Infrastructure:**
+**Infrastructure:**  
 Cloud Services: AWS Free Tier  
 
 **CI/CD:** 
