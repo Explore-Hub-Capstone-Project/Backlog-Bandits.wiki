@@ -18,5 +18,14 @@ Our travel planner web application offers a seamless and comprehensive solution 
 ## Container view:
 ![Container Diagram](https://github.com/khusboo30/Backlog-Bandits/blob/main/Container1.png?raw=true)
 ## Non-functional requirements:
+* Performance: Quick response times and minimal downtime for all features.
+
+* Security: Secure handling and transmission of user data during transactions.
+
+* Usability: Intuitive interfaces with efficient navigation and clear instructions.
+
+* Reliability: Dependable availability and consistent performance under varying loads.
+
+* Scalability: Ability to handle increasing user traffic and data volume without compromising performance.
 
 
