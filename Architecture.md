@@ -4,20 +4,20 @@ Our travel planner web application offers a seamless and comprehensive solution 
 ## Technology Stack:
 
 **Backend:**    
-Languages:Javascript  
-Frameworks: NestJS  
-Databases: mysql  
+Languages:Python
+Frameworks: FastAPI  
+Databases: MongoDB
 Testing: Jest  
-Package Management and Dependency Management: npm
+Package Management and Dependency Management: uvicorn
 
 **Frontend:**  
-language: Javascript  
+language: Typescript  
 Core Technologies: HTML, CSS (with SCSS as a preprocessor for advanced styling capabilities)  
-Frameworks/Libraries: React  
+Frameworks/Libraries: React, MaterialUI 
 CSS Frameworks: Bootstrap  
 
 **Infrastructure:**  
-Cloud Services: AWS Free Tier  
+Cloud Services: Vercel  
 
 **CI/CD:** 
 GitHub Actions 
