@@ -29,8 +29,9 @@ GitHub Actions
 ## High-level Context View:
 ![Context Diagram](https://github.com/khusboo30/Backlog-Bandits/blob/main/context.png?raw=true)
 ## Container view:
-![Container Diagram](https://github.com/khusboo30/Backlog-Bandits/blob/main/Container1.png?raw=true)
+![Container Diagram](https://github.com/Explore-Hub-Capstone-Project/Backlog-Bandits/blob/main/app/lib/Container1.png?raw=true)
 ## Non-functional requirements:
+
 * Performance: Quick response times and minimal downtime for all features.
 
 * Security: Secure handling and transmission of user data during transactions.
