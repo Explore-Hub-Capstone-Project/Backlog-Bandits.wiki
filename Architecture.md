@@ -7,9 +7,8 @@ Our travel planner web application offers a seamless and comprehensive solution 
 Languages:Python
 Frameworks: FastAPI  
 Databases: MongoDB
-Testing: Jest  
-Package Management and Dependency Management: uvicorn
-
+Testing: Pytest 
+Package Management and Dependency Management: Poetry
 **Frontend:**  
 language: Typescript  
 Core Technologies: HTML, CSS (with SCSS as a preprocessor for advanced styling capabilities)  
