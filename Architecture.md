@@ -27,7 +27,8 @@ GitHub Actions
 **Version Control:**    Github
 
 ## High-level Context View:
-![Context Diagram](https://github.com/khusboo30/Backlog-Bandits/blob/main/context.png?raw=true)
+![Context Diagram](https://github.com/Explore-Hub-Capstone-Project/Backlog-Bandits/blob/main/app/lib/context.png?raw=true)
+
 ## Container view:
 ![Container Diagram](https://github.com/Explore-Hub-Capstone-Project/Backlog-Bandits/blob/main/app/lib/Container1.png?raw=true)
 ## Non-functional requirements:
