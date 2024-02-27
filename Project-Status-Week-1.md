@@ -1,6 +1,6 @@
 # Project ExploreHUB Status Update
 ## MID of Sprint 1
-## Date:  2024-02-07 - 2024-03-06
+## Date:  2024-02-07 - 2024-02-28
 ## Major Project Feature Summary:
 | Feature | Status | Symbol |
 |:--|:--|:-- |
@@ -8,6 +8,8 @@
  |Signup       |  Completed    |   ✅   |
 |Flight Search   |  In Progress  |   🔶   |
 |Accomodation    |  Pending      |   ⛔️   |
+|Attraction    |  Pending      |   ⛔️   |
+|Climate    |  Pending      |   ⛔️   |
 
 
 **Major Project Feature % completed to date**
