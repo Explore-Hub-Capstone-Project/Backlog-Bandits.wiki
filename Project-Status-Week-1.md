@@ -2,6 +2,7 @@
 ## MID of Sprint 1
 ## Date:  2024-02-07 - 2024-03-06
 ## Major Project Feature Summary:
+|:--|:--|
 
    Feature      |   Status      | Symbol | 
    Login        |  Completed    |   ✅   |
