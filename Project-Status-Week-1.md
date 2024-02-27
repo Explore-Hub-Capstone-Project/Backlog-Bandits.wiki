@@ -4,11 +4,10 @@
 ## Major Project Feature Summary:
 | Feature | Status | Symbol |
 |:--|:--|:-- |
-
-   Login        |  Completed    |   ✅   |
-   Signup       |  Completed    |   ✅   |
-Flight Search   |  In Progress  |   🔶   |
-Accomodation    |  Pending      |   ⛔️   |
+| Login        |  Completed    |   ✅   |
+ |Signup       |  Completed    |   ✅   |
+|Flight Search   |  In Progress  |   🔶   |
+|Accomodation    |  Pending      |   ⛔️   |
 
 
 **Major Project Feature % completed to date**
