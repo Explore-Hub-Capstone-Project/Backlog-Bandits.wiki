@@ -7,8 +7,8 @@
 | Login        |  Completed    |   ✅   |
  |Signup       |  Completed    |   ✅   |
 |Flight Search   |  In Progress  |   🔶   |
-|Accomodation    |  Pending      |   ⛔️   |
-|Attraction    |  Pending      |   ⛔️   |
+|Accomodation Search   |  Pending      |   ⛔️   |
+|Attraction Search   |  Pending      |   ⛔️   |
 |Climate    |  Pending      |   ⛔️   |
 
 
