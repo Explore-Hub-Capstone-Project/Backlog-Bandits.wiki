@@ -21,12 +21,10 @@ This is NOT a list of activities.  Activities change each week as they are compl
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
 | Sign Up / Sign In | ✅ | 100% |
-| Edit/delete a item or set as used | ✅ | 100% |
-| Notification feature - notify the user when an item is about to expire | ✅ | 100% |
-| Barcode scanning  | ⛔️ | 0% |
-| Add expired item feature | 🔶 | 50% |
-| Estimation fetaure - estimates the expiration date based on the product category type | 🔶 | 25% |
-| ... | ✅ | 100% |
+|Flight Search | 🔶 | 50% |
+| Accomodation Search | ⛔️ | 0% |
+| Attraction Search | ⛔️ | 0% |
+| Climate | ⛔️ | 0% |
 
 
 ## Current Project Status Summary:   (indicate here if the overall project is GREEN, AMBER or RED)
