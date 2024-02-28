@@ -37,24 +37,24 @@ The team will continue with the development of the Flight search feature, testin
 ## Individual Team Member Status:
 describe what the team members are working on in the past week, how they are progressing, what they plan to do in the upcoming week.
 
-* **Alice**: Working on the expense report feature. Writing unit testing.
+* **Sagar**: Working on the expense report feature. Writing unit testing.
     
   **Next week:** Deploy the expense report and write automated testing.
 
-* **Bob**: Bug solving and writing unit test.
+* **Khusboo**: Bug solving and writing unit test.
 
   **Next week:** Continue Writing unit tests and Bug fixing.
 
-* **Carlos**: Worked on the Enhancing the product detail gathering.
+* **Anita**: Worked on the Enhancing the product detail gathering.
 
   **Next week:**  Continue Writing unit tests and deploy the Enhancing the product detail gathering endpoint on staging.
 
-* **Divyesh**: Manually testing the application.
+* **Saurabh**: Manually testing the application.
 
   **Next week:** Resolve the issue that occurred on the pipeline. Then continue monitoring the pipelines and manual testing the 
                  application.
 
-* **Emol**: Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
+* **Dhruvi**: Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
               features developed.
 
   **Next week:** Trail of usability testing of the system. Updating final report.
