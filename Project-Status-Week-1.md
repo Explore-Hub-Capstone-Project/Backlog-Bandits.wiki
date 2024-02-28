@@ -14,10 +14,6 @@
 
 **Major Project Feature % completed to date**
 
-include here the list of major features of the project that are in scope to be completed by the end of the semester.  
-
-This is NOT a list of activities.  Activities change each week as they are completed.  These are the list of product features.  Product features do not change.  This list of features should remain the same for the entirety of the project, the only thing that will change will be the percentage complete.
-
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
 | Sign Up / Sign In | ✅ | 100% |
@@ -28,17 +24,14 @@ This is NOT a list of activities.  Activities change each week as they are compl
 
 
 ## Current Project Status Summary:   (indicate here if the overall project is GREEN, AMBER or RED)
-
-describe the overall status of the project, for example:  The project is close to complete, only fixing bugs. Enhancement of the product detail gathering is completed. We will test everything on development and then we will deploy it in production and run the final test.
+The overall project status is AMBER 🔶. We have completed the login and signup features and currently working on the Flight search feature. Till date we are on track.
 
 ## Team Status Summary:
-describe here in general what the team is focused on.  For example:
-The team will continue with the development of the expense report feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
+The team will continue with the development of the Flight search feature, testing it, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
 
 ## Team Goals for the upcoming week: 
-describe what are the goals of the team in the upcoming week, for example:
-- Integration of expense report feature on the front end.
-- Writing unit tests.
+- Testing the flight search feature.
+- Fixing issues in the application.
 
 
 ## Individual Team Member Status:
