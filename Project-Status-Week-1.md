@@ -43,7 +43,7 @@ describe what the team members are working on in the past week, how they are pro
 
 * **Khusboo**: Worked on login page.
 
-  **Next week:** Writing unit tests and Bug fixing.
+  **Next week:** Writing tests and Bug fixing.
 
 * **Anita**: Worked on the Enhancing and Signup.
 
@@ -63,13 +63,8 @@ describe what the team activities were (meetings, discussions, etc)
 
 Description of activities in the past week, the date, and who was involved
 
-* Working group meeting (ALL) 04/15/2022
-* Pair programming & debugging (Bob & Carlos) 04/17/2022
+* Group meeting (ALL) 02/14/2024
+* Group meeting (ALL) 02/21/2024
 
 ## Team Project Decisions:
-describe any major decisions taken by the team in the past week
-
-* No changes since last week
-
-## Other Comments:
-No other comments
+Changed the Database from PostgreSQL to MongoDB.
