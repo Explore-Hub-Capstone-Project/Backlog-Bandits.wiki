@@ -41,11 +41,11 @@ describe what the team members are working on in the past week, how they are pro
     
   **Next week:** Deploy the Flight Search feature.
 
-* **Khusboo**: Bug solving and writing unit test.
+* **Khusboo**: Worked on login page.
 
-  **Next week:** Continue Writing unit tests and Bug fixing.
+  **Next week:** Writing unit tests and Bug fixing.
 
-* **Anita**: Worked on the Enhancing the Login and Signup.
+* **Anita**: Worked on the Enhancing and Signup.
 
   **Next week:**  Work on the flight search feature.
 
