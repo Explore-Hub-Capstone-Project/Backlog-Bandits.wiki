@@ -45,7 +45,7 @@ describe what the team members are working on in the past week, how they are pro
 
   **Next week:** Writing tests and Bug fixing for flight search.
 
-* **Anita**: Worked on the Enhancing and Signup, setting up API, React App.
+* **Anita**: Worked on the Signup- setting up API, React App.
 
   **Next week:**  Work on the saving favorite flight for flight Search.
 
