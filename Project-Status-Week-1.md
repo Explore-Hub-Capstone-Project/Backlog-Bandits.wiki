@@ -43,15 +43,15 @@ describe what the team members are working on in the past week, how they are pro
 
 * **Khusboo**: Worked on login page.
 
-  **Next week:** Writing tests and Bug fixing.
+  **Next week:** Writing tests and Bug fixing for flight search.
 
 * **Anita**: Worked on the Enhancing and Signup, setting up API, React App.
 
   **Next week:**  Work on the saving favorite flight for flight Search.
 
-* **Saurabh**: Manually testing the application, working on flight search frontend.
+* **Saurabh**: Manually testing the application
 
-  **Next week:** Continue manual testing the application.
+  **Next week:** Continue manual testing the application, working on flight search frontend.
 
 * **Dhruvi**: Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
               features developed, working on saving flight search result -frontend.
