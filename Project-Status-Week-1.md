@@ -56,7 +56,7 @@ describe what the team members are working on in the past week, how they are pro
 * **Dhruvi**: Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
               features developed
 
-  **Next week:** Updating final report, working on saving flight search result -frontend.
+  **Next week:** Updating final report, working on saving flight search result feature -frontend.
 
 ## Past week team activities:
 describe what the team activities were (meetings, discussions, etc)
