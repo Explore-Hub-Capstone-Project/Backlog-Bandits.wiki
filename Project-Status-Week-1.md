@@ -51,12 +51,12 @@ describe what the team members are working on in the past week, how they are pro
 
 * **Saurabh**: Manually testing the application
 
-  **Next week:** Continue manual testing the application, working on flight search frontend.
+  **Next week:** Work on flight search frontend.
 
 * **Dhruvi**: Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
               features developed
 
-  **Next week:** Updating final report, working on saving flight search result feature -frontend.
+  **Next week:** Updating final report, Manual Testing 
 
 ## Past week team activities:
 describe what the team activities were (meetings, discussions, etc)
