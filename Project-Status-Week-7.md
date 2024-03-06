@@ -34,7 +34,7 @@ The team will continue with the development of the Accomodation Finder feature, 
 
   **Next week:** Work on manual testing for Flight search and bug fixing.
 
-* **Anita**: Worked on the saving favorite flight for flight search.
+* **Anita**: Worked on the saving favorite flight for flight search in backend .
 
   **Next week:**  Work on backend development of accomodation finder.
 
