@@ -25,7 +25,6 @@ The team will continue with the development of the Accomodation Finder feature, 
 
 
 ## Individual Team Member Status:
-describe what the team members are working on in the past week, how they are progressing, what they plan to do in the upcoming week.
 
 * **Sagar**: Deployed the Flight Search feature.
     
@@ -48,9 +47,6 @@ describe what the team members are working on in the past week, how they are pro
   **Next week:** Work on frontend for accomodation finder. 
 
 ## Past week team activities:
-describe what the team activities were (meetings, discussions, etc)
-
-Description of activities in the past week, the date, and who was involved
 
 * Group meeting (ALL) 03/05/2024
 
