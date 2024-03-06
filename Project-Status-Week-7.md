@@ -50,5 +50,8 @@ The team will continue with the development of the Accomodation Finder feature, 
 
 * Group meeting (ALL) 03/05/2024
 
+## Test Case Sheet:
+* https://docs.google.com/spreadsheets/d/1yg0ce51e0sryjOgdK22lrSBimCfgVCBjQmymayh1W0k/edit#gid=0
+
 
 
