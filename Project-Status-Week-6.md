@@ -25,7 +25,6 @@ The team will continue with the development of the Flight search feature, testin
 
 
 ## Individual Team Member Status:
-describe what the team members are working on in the past week, how they are progressing, what they plan to do in the upcoming week.
 
 * **Sagar**: Working on the Flight Search feature.
     
@@ -49,9 +48,6 @@ describe what the team members are working on in the past week, how they are pro
   **Next week:** Updating final report, Manual Testing 
 
 ## Past week team activities:
-describe what the team activities were (meetings, discussions, etc)
-
-Description of activities in the past week, the date, and who was involved
 
 * Group meeting (ALL) 02/14/2024
 * Group meeting (ALL) 02/21/2024
