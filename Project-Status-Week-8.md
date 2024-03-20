@@ -7,7 +7,7 @@
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
 | Sign Up / Sign In | ✅ | 100% |
-|Flight Search | ✅ | 100% |
+| Flight Search | ✅ | 100% |
 | Climate | 🔶 | 50% |
 | Accomodation Search | ⛔️ | 0% |
 | Attraction Search | ⛔️ | 0% |
@@ -20,35 +20,36 @@ The overall project status is GREEN. We have completed the login signup and Flig
 The team will continue with the development of the Climate feature, testing it, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
 
 ## Team Goals for the upcoming week: 
-- Development of Accomodation finder feature.
+- Development of Accomodation search feature.
+-Testing for Climate Feature
 - Fixing issues in the application.
 
 
 ## Individual Team Member Status:
 
-* **Sagar**: Deployed the Flight Search feature.
+* **Sagar**: Developed backend for climate finder.
     
   **Next week:** Develop backend for accomodation finder.
 
-* **Khusboo**: Wrote tests cases for flight search.
+* **Khusboo**: Performed manual testing of tests cases for flight search and climate feature. Drafted test cases for Climate feature.
 
-  **Next week:** Work on manual testing for Flight search and bug fixing.
+  **Next week:** Work on Accomodation finder frontend.
 
-* **Anita**: Worked on the saving favorite flight for flight search in backend .
+* **Anita**: Worked on backend development of accomodation finder.
 
-  **Next week:**  Work on backend development of accomodation finder.
+  **Next week:**  Continue working on backend development of accomodation finder.
 
-* **Saurabh**: Worked on flight search frontend.
+* **Saurabh**: Worked on climate feature frontend.
 
   **Next week:** Work on frontend for accomodation finder.
 
-* **Dhruvi**: Updated final report, and worked on manual testing of Login and signup.
+* **Dhruvi**: Worked on frontend for climate feature.
 
-  **Next week:** Work on frontend for accomodation finder. 
+  **Next week:** Draft test cases for Accomodation search feature.
 
 ## Past week team activities:
 
-* Group meeting (ALL) 03/05/2024
+* Group meeting (ALL) 03/13/2024
 
 ## Test Case Sheet:
 * https://docs.google.com/spreadsheets/d/1yg0ce51e0sryjOgdK22lrSBimCfgVCBjQmymayh1W0k/edit#gid=0
