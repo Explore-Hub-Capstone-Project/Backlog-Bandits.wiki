@@ -9,7 +9,7 @@
 | Sign Up / Sign In | ✅ | 100% |
 | Flight Search | ✅ | 100% |
 | Climate | 🔶 | 50% |
-| Accomodation Search | ⛔️ | 0% |
+| Accomodation Search | 🔶 | 30% |
 | Attraction Search | ⛔️ | 0% |
 
 
@@ -21,7 +21,7 @@ The team will continue with the development of the Climate feature, testing it, 
 
 ## Team Goals for the upcoming week: 
 - Development of Accomodation search feature.
--Testing for Climate Feature
+- Testing for Accomodation search Feature
 - Fixing issues in the application.
 
 
