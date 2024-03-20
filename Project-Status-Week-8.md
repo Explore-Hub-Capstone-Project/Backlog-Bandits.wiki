@@ -8,7 +8,7 @@
 |:--|:--|:-- |
 | Sign Up / Sign In | ✅ | 100% |
 | Flight Search | ✅ | 100% |
-| Climate | 🔶 | 50% |
+| Climate | 🔶 | 80% |
 | Accomodation Search | 🔶 | 30% |
 | Attraction Search | ⛔️ | 0% |
 
