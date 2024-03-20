@@ -29,7 +29,7 @@ The team will continue with the development of the Climate feature, testing it, 
 
 * **Sagar**: Developed backend for climate finder.
     
-  **Next week:** Develop backend for accomodation finder.
+  **Next week:** Develop backend for attraction.
 
 * **Khusboo**: Performed manual testing of tests cases for flight search and climate feature. Drafted test cases for Climate feature.
 
@@ -41,11 +41,11 @@ The team will continue with the development of the Climate feature, testing it, 
 
 * **Saurabh**: Worked on climate feature frontend.
 
-  **Next week:** Work on frontend for accomodation finder.
+  **Next week:** Work on frontend for attraction finder.
 
 * **Dhruvi**: Worked on frontend for climate feature.
 
-  **Next week:** Draft test cases for Accomodation search feature.
+  **Next week:** Draft test cases for Accomodation search feature and work on frontend for accomodation finder.
 
 ## Past week team activities:
 
