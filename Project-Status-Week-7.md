@@ -21,6 +21,7 @@ The team will continue with the development of the Accomodation Finder feature, 
 
 ## Team Goals for the upcoming week: 
 - Development of Accomodation finder feature.
+-Development of Climate feature
 - Fixing issues in the application.
 
 
@@ -28,7 +29,7 @@ The team will continue with the development of the Accomodation Finder feature, 
 
 * **Sagar**: Deployed the Flight Search feature.
     
-  **Next week:** Develop backend for accomodation finder.
+  **Next week:** Develop backend for climate finder.
 
 * **Khusboo**: Wrote tests cases for flight search.
 
