@@ -17,11 +17,11 @@
 The overall project status is GREEN. We have completed the login signup and Flight search feature. Currently we are working on testing the functionalities. Till date we are on track.
 
 ## Team Status Summary:
-The team will continue with the development of the Accomodation Finder feature, testing it, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
+The team will continue with the development of the Accomodation Finder feature and Climate feature, testing it, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
 
 ## Team Goals for the upcoming week: 
 - Development of Accomodation finder feature.
--Development of Climate feature
+- Development of Climate feature
 - Fixing issues in the application.
 
 
