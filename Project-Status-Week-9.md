@@ -28,7 +28,7 @@ The team will continue with the development of the Attraction Search feature and
 
 * **Sagar**: Developed backend for Attraction.
     
-  **Next week:** Fixing bugs.
+  **Next week:** Work on backend for Attraction Feature.
 
 * **Khusboo**: Worked on frontend of Accomodation finder.
 
