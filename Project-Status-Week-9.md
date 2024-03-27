@@ -1,6 +1,6 @@
 # Project ExploreHUB Status Update
-## MID of Sprint 2
-## Date:  2024-03-06 - 2024-03-20
+## END of Sprint 2
+## Date:  2024-03-20 - 2024-03-26
 
 **Major Project Feature % completed to date**
 
@@ -8,48 +8,47 @@
 |:--|:--|:-- |
 | Sign Up / Sign In | ✅ | 100% |
 | Flight Search | ✅ | 100% |
-| Climate | 🔶 | 80% |
-| Accomodation Search | 🔶 | 30% |
-| Attraction Search | ⛔️ | 0% |
-
+| Climate | ✅ | 100% |
+| Accomodation Search | 🔶 | 80% |
+| Attraction Search | 🔶 | 20% |
 
 ## Current Project Status Summary:   (indicate here if the overall project is GREEN, AMBER or RED)
-The overall project status is GREEN. We have completed the login signup and Flight search feature. Currently we are working on testing the functionalities. Till date we are on track.
+The overall project status is GREEN. We have completed the Accomodation Search feature. Currently we are working on the development of the Attarction Search and Cart functionalities. Till date we are on track.
 
 ## Team Status Summary:
-The team will continue with the development of the Climate feature, testing it, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
+The team will continue with the development of the Attraction Search feature and Cart deature, testing it, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
 
 ## Team Goals for the upcoming week: 
-- Development of Accomodation search feature.
-- Testing for Accomodation search Feature
+- Development of Attraction search feature.
+- Testing for Arraction search Feature
 - Fixing issues in the application.
 
 
 ## Individual Team Member Status:
 
-* **Sagar**: Developed backend for climate finder.
+* **Sagar**: Developed backend for Attraction.
     
-  **Next week:** Develop backend for attraction.
+  **Next week:** Fixing bugs.
 
-* **Khusboo**: Performed manual testing of tests cases for flight search and climate feature. Drafted test cases for Climate feature.
+* **Khusboo**: Worked on frontend of Accomodation finder.
 
-  **Next week:** Work on Accomodation finder frontend.
+  **Next week:** Work on frontend for Cart
 
 * **Anita**: Worked on backend development of accomodation finder.
 
-  **Next week:**  Continue working on backend development of accomodation finder.
+  **Next week:**  Fixing bugs.
 
-* **Saurabh**: Worked on climate feature frontend.
+* **Saurabh**: Worked on attraction finder frontend.
 
   **Next week:** Work on frontend for attraction finder.
 
-* **Dhruvi**: Worked on frontend for climate feature.
+* **Dhruvi**: Drafted test cases for Accomodation search feature.
 
-  **Next week:** Draft test cases for Accomodation search feature and work on frontend for accomodation finder.
+  **Next week:** Draft test cases for Attraction search feature.
 
 ## Past week team activities:
 
-* Group meeting (ALL) 03/13/2024
+* Group meeting (ALL) 03/26/2024
 
 ## Test Case Sheet:
 * https://docs.google.com/spreadsheets/d/1yg0ce51e0sryjOgdK22lrSBimCfgVCBjQmymayh1W0k/edit#gid=0
