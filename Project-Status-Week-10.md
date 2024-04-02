@@ -13,7 +13,7 @@
 | Attraction Search | 🔶 | 80% |
 
 ## Current Project Status Summary:   (indicate here if the overall project is GREEN, AMBER or RED)
-The overall project status is GREEN. We have completed the Attraction feature. Currently we are working on the development of the Attarction Search and Cart functionalities. Till date we are on track.
+The overall project status is GREEN. We have completed the Accomodation feature. Currently we are working on the development of the Attraction Search and Cart functionalities. Till date we are on track.
 
 ## Team Status Summary:
 The team will continue with the development of the Attraction Search feature and Cart deature, testing it, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
@@ -28,23 +28,23 @@ The team will continue with the development of the Attraction Search feature and
 
 * **Sagar**: Developed backend for Attraction.
     
-  **Next week:** Work on backend for Attraction Feature.
+  **Next week:** Work on bug fixes.
 
-* **Khusboo**: Worked on frontend of Accomodation finder.
+* **Khusboo**: Worked on frontend for Cart.
 
-  **Next week:** Work on frontend for Cart
+  **Next week:** Work on frontend for Attraction.
 
-* **Anita**: Worked on backend development of accomodation finder.
+* **Anita**: Worked on bug fixing and testing.
 
   **Next week:**  Fixing bugs.
 
 * **Saurabh**: Worked on attraction finder frontend.
 
-  **Next week:** Work on frontend for attraction finder.
+  **Next week:** Run test cases for Accomodation finder.
 
-* **Dhruvi**: Drafted test cases for Accomodation search feature.
+* **Dhruvi**: Drafted test cases for Attraction feature.
 
-  **Next week:** Draft test cases for Attraction search feature.
+  **Next week:** Draft test cases for Cart feature.
 
 ## Past week team activities:
 
