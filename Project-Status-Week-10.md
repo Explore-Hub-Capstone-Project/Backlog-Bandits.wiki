@@ -27,7 +27,7 @@ The team will continue with the testing of the Attraction Search feature and Car
 
 ## Individual Team Member Status:
 
-* **Sagar**: Developed backend for Attraction.
+* **Sagar**: Worked on bug fixing and testing.
     
   **Next week:** Work on payment feature.
 
@@ -35,7 +35,7 @@ The team will continue with the testing of the Attraction Search feature and Car
 
   **Next week:** Work on Payment feature frontend.
 
-* **Anita**: Worked on bug fixing and testing.
+* **Anita**: Developed backend for Attraction.
 
   **Next week:**  Fixing bugs.
 
