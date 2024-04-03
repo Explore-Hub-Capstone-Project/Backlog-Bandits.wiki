@@ -11,16 +11,17 @@
 | Climate | ✅ | 100% |
 | Accomodation Search | ✅  | 100% |
 | Attraction Search | 🔶 | 80% |
+| Cart | 🔶 | 80% |
 
 ## Current Project Status Summary:   (indicate here if the overall project is GREEN, AMBER or RED)
-The overall project status is GREEN. We have completed the Accomodation feature. Currently we are working on the development of the Attraction Search and Cart functionalities. Till date we are on track.
+The overall project status is GREEN. We have completed the Attraction and Cart feature. Currently we are planning to work on the development of the payment functionalities. Till date we are on track.
 
 ## Team Status Summary:
-The team will continue with the development of the Attraction Search feature and Cart deature, testing it, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
+The team will continue with the testing of the Attraction Search feature and Cart feature. Also, resolving any issues identified in the application. We will start with the development of the payment feature.
 
 ## Team Goals for the upcoming week: 
-- Development of Attraction search feature.
-- Testing for Arraction search Feature
+- Development of payment gateway feature.
+- Testing for Attraction and Cart Feature
 - Fixing issues in the application.
 
 
@@ -28,11 +29,11 @@ The team will continue with the development of the Attraction Search feature and
 
 * **Sagar**: Developed backend for Attraction.
     
-  **Next week:** Work on bug fixes.
+  **Next week:** Work on payment feature.
 
 * **Khusboo**: Worked on frontend for Cart.
 
-  **Next week:** Work on frontend for Attraction.
+  **Next week:** Work on Payment feature frontend.
 
 * **Anita**: Worked on bug fixing and testing.
 
@@ -40,11 +41,11 @@ The team will continue with the development of the Attraction Search feature and
 
 * **Saurabh**: Worked on attraction finder frontend.
 
-  **Next week:** Run test cases for Accomodation finder.
+  **Next week:** Run test cases for Attraction.
 
 * **Dhruvi**: Drafted test cases for Attraction feature.
 
-  **Next week:** Draft test cases for Cart feature.
+  **Next week:** Run test cases for Cart feature.
 
 ## Past week team activities:
 
