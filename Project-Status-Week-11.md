@@ -1,6 +1,6 @@
 # Project ExploreHUB Status Update
-## MID of Sprint 3
-## Date:  2024-03-26 - 2024-04-03
+## END of Sprint 3
+## Date:  2024-04-03 - 2024-04-09
 
 **Major Project Feature % completed to date**
 
@@ -10,8 +10,8 @@
 | Flight Search | ✅ | 100% |
 | Climate | ✅ | 100% |
 | Accomodation Search | ✅  | 100% |
-| Attraction Search | 🔶 | 80% |
-| Cart | 🔶 | 80% |
+| Attraction Search | ✅ | 100% |
+| Cart | ✅ | 100% |
 
 ## Current Project Status Summary:   (indicate here if the overall project is GREEN, AMBER or RED)
 The overall project status is GREEN. We have completed the Attraction and Cart feature. Currently we are planning to work on the development of the payment functionalities. Till date we are on track.
@@ -49,7 +49,7 @@ The team will continue with the testing of the Attraction Search feature and Car
 
 ## Past week team activities:
 
-* Group meeting (ALL) 04/02/2024
+* Group meeting (ALL) 04/09/2024
 
 ## Test Case Sheet:
 * https://docs.google.com/spreadsheets/d/1yg0ce51e0sryjOgdK22lrSBimCfgVCBjQmymayh1W0k/edit#gid=0
