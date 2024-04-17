@@ -14,7 +14,7 @@
 | Cart | ✅ | 100% |
 
 ## Current Project Status Summary:   (indicate here if the overall project is GREEN, AMBER or RED)
-The overall project status is GREEN. We have completed All the features. We have completed the deployment of the project.
+The overall project status is GREEN. We have completed All the features. We have completed the deployment automation of the project on Github Action and added a 404 page when the url is wrong.
 ## Team Status Summary:
 The team will continue with the testing of the features. Also, resolving any issues identified in the application.
 
