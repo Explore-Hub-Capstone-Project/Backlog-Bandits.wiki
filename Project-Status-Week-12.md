@@ -14,13 +14,12 @@
 | Cart | ✅ | 100% |
 
 ## Current Project Status Summary:   (indicate here if the overall project is GREEN, AMBER or RED)
-The overall project status is GREEN. We have completed All the features. Currently we are planning to work on the deployment of the project and the payment functionalities. Till date we are on track.
+The overall project status is GREEN. We have completed All the features. We have completed the deployment of the project and are currently working on the payment functionality. Till date we are on track.
 
 ## Team Status Summary:
 The team will continue with the testing of the features. Also, resolving any issues identified in the application.
 
 ## Team Goals for the upcoming week: 
-- Deployment of the project.
 - Development of payment gateway feature.
 - Fixing issues in the application.
 
