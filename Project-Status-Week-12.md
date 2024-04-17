@@ -27,7 +27,7 @@ The team will continue with the testing of the features. Also, resolving any iss
 
 ## Individual Team Member Status:
 
-* The team will work on testing and deployment of the application.
+* The team will work on testing and deployment of the application.We are also working on the final presentation.
 
 ## Past week team activities:
 
